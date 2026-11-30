@@ -1,5 +1,5 @@
 {
- "fetched": "2026-11-23",
+ "fetched": "2026-11-30",
  "problems": [],
  "justices": [
   {
@@ -261,40 +261,6 @@
   {
    "st": "AL",
    "court": "Supreme Court of Alabama",
-   "name": "Greg Cook",
-   "chief": null,
-   "wiki": "Greg_Cook_(judge)",
-   "born": 1962,
-   "start": 2023,
-   "termEnds": 2028,
-   "party": "Republican",
-   "appointer": null,
-   "appointerParty": null,
-   "electedParty": "Republican",
-   "lawSchool": "Harvard",
-   "wikidata": "Q115813053",
-   "sex": "M",
-   "schools": [],
-   "categories": [
-    "1962 births",
-    "20th-century American lawyers",
-    "21st-century American lawyers",
-    "21st century Alabama state court judges",
-    "Alabama Republicans",
-    "Alabama lawyers",
-    "Baptists from Alabama",
-    "Duke University alumni",
-    "Harvard Law School alumni",
-    "Judges of the United States District Court for the Northern District of Alabama",
-    "Justices of the Supreme Court of Alabama",
-    "Living people",
-    "United States Air Force officers",
-    "United States district court judges appointed by Donald Trump"
-   ]
-  },
-  {
-   "st": "AL",
-   "court": "Supreme Court of Alabama",
    "name": "Chris McCool",
    "chief": null,
    "wiki": "Chris_McCool",
@@ -352,6 +318,25 @@
     "Living people",
     "University of Alabama School of Law alumni"
    ]
+  },
+  {
+   "st": "AL",
+   "court": "Supreme Court of Alabama",
+   "name": "Bill Cole",
+   "chief": null,
+   "wiki": null,
+   "born": null,
+   "start": 2026,
+   "termEnds": 2028,
+   "party": "Republican",
+   "appointer": "Kay Ivey (R)",
+   "appointerParty": "Republican",
+   "electedParty": "Republican",
+   "lawSchool": "Alabama",
+   "wikidata": null,
+   "sex": null,
+   "schools": [],
+   "categories": []
   },
   {
    "st": "AK",
@@ -1848,13 +1833,13 @@
    ],
    "categories": [
     "1961 births",
+    "2006 dismissal of U.S. attorneys",
     "20th-century American lawyers",
     "20th-century American women lawyers",
     "21st-century American judges",
     "21st-century American lawyers",
     "21st-century American women judges",
     "21st-century people from Connecticut",
-    "Dismissal of U.S. attorneys controversy",
     "Harvard Law School alumni",
     "Justices of the Connecticut Supreme Court",
     "Living people",
@@ -3396,7 +3381,7 @@
    "court": "Idaho Supreme Court",
    "name": "Jason Scott",
    "chief": null,
-   "wiki": null,
+   "wiki": "Jason_Scott_(judge)",
    "born": null,
    "start": 2026,
    "termEnds": 2030,
@@ -3405,10 +3390,18 @@
    "appointerParty": "Republican",
    "electedParty": null,
    "lawSchool": "Duke",
-   "wikidata": null,
-   "sex": null,
+   "wikidata": "Q142280742",
+   "sex": "M",
    "schools": [],
-   "categories": []
+   "categories": [
+    "21st-century American judges",
+    "Duke University School of Law alumni",
+    "Idaho State University alumni",
+    "Idaho state court judges",
+    "Justices of the Idaho Supreme Court",
+    "Living people",
+    "People from Pocatello, Idaho"
+   ]
   },
   {
    "st": "IL",
@@ -3774,15 +3767,15 @@
    "sex": "M",
    "schools": [
     {
-     "school": "Indiana University Maurer School of Law",
-     "degree": null
-    },
-    {
      "school": "Crown Point High School",
      "degree": null
     },
     {
      "school": "Indiana University Bloomington",
+     "degree": null
+    },
+    {
+     "school": "Indiana University Maurer School of Law",
      "degree": null
     }
    ],
@@ -6637,13 +6630,12 @@
    ],
    "categories": [
     "1970 births",
-    "21st-century American judges",
+    "21st-century Missouri state court judges",
     "Assistant United States attorneys",
     "Judges of the Supreme Court of Missouri",
     "Living people",
     "Missouri lawyers",
     "Missouri state court judge stubs",
-    "Missouri state court judges",
     "People from Springfield, Missouri",
     "University of Missouri School of Law alumni",
     "William Jewell College alumni"
@@ -6677,8 +6669,8 @@
    ],
    "categories": [
     "1958 births",
-    "21st-century American judges",
     "21st-century American women judges",
+    "21st-century Missouri state court judges",
     "Chief justices of the Supreme Court of Missouri",
     "Judges of the Supreme Court of Missouri",
     "Living people",
@@ -6723,7 +6715,7 @@
    ],
    "categories": [
     "1963 births",
-    "21st-century American judges",
+    "21st-century Missouri state court judges",
     "Chief justices of the Supreme Court of Missouri",
     "Judges of the Supreme Court of Missouri",
     "Living people",
@@ -6763,14 +6755,13 @@
    "categories": [
     "1961 births",
     "20th-century American lawyers",
-    "21st-century American judges",
     "21st-century American lawyers",
+    "21st-century Missouri state court judges",
     "Drury University alumni",
     "Judges of the Supreme Court of Missouri",
     "Living people",
     "Missouri lawyers",
     "Missouri state court judge stubs",
-    "Missouri state court judges",
     "New York (state) lawyers",
     "People from Jefferson City, Missouri",
     "University of Missouri School of Law alumni"
@@ -6801,8 +6792,8 @@
     "20th-century American women lawyers",
     "21st-century African-American lawyers",
     "21st-century African-American women",
-    "21st-century American judges",
     "21st-century American women judges",
+    "21st-century Missouri politicians",
     "African-American judges",
     "American women prosecutors",
     "Circuit court judges in the United States",
@@ -6837,9 +6828,9 @@
     "1970s births",
     "20th-century American lawyers",
     "20th-century American women lawyers",
-    "21st-century American judges",
     "21st-century American lawyers",
     "21st-century American women judges",
+    "21st-century Missouri state court judges",
     "American women prosecutors",
     "Judges of the Supreme Court of Missouri",
     "Living people",
@@ -6870,9 +6861,9 @@
     "1970s births",
     "20th-century American lawyers",
     "20th-century American women lawyers",
-    "21st-century American judges",
     "21st-century American lawyers",
     "21st-century American women judges",
+    "21st-century Missouri state court judges",
     "Judges of the Supreme Court of Missouri",
     "Living people",
     "Missouri Court of Appeals judges",
@@ -12105,8 +12096,8 @@
     "20th-century African-American women",
     "21st-century African-American lawyers",
     "21st-century African-American women",
-    "21st-century American judges",
     "21st-century American women judges",
+    "21st-century Virginia state court judges",
     "African-American judges",
     "American state court judge stubs",
     "Chief justices of the Supreme Court of Virginia",
@@ -12152,7 +12143,7 @@
    ],
    "categories": [
     "1961 births",
-    "21st-century American judges",
+    "21st-century Virginia state court judges",
     "Judges of the Court of Appeals of Virginia",
     "Justices of the Supreme Court of Virginia",
     "Living people",
@@ -12190,7 +12181,7 @@
    ],
    "categories": [
     "1972 births",
-    "21st-century American judges",
+    "21st-century Virginia state court judges",
     "Judges of the Court of Appeals of Virginia",
     "Justices of the Supreme Court of Virginia",
     "Living people",
@@ -12228,8 +12219,8 @@
    ],
    "categories": [
     "1955 births",
-    "21st-century American judges",
     "21st-century American women judges",
+    "21st-century Virginia state court judges",
     "American state court judge stubs",
     "Emory & Henry University alumni",
     "Judges of the Court of Appeals of Virginia",
@@ -12269,7 +12260,7 @@
    "categories": [
     "1970 births",
     "20th-century American lawyers",
-    "21st-century American judges",
+    "21st-century Virginia state court judges",
     "Antonin Scalia Law School alumni",
     "College of William & Mary alumni",
     "Judges of the Court of Appeals of Virginia",
@@ -12299,7 +12290,7 @@
    "categories": [
     "1965 births",
     "20th-century American lawyers",
-    "21st-century American judges",
+    "21st-century Virginia state court judges",
     "American University Washington College of Law alumni",
     "Justices of the Supreme Court of Virginia",
     "Living people",
@@ -12337,7 +12328,7 @@
    "categories": [
     "1958 births",
     "20th-century African-American lawyers",
-    "21st-century American judges",
+    "21st-century Virginia state court judges",
     "African-American judges",
     "Judges of the Court of Appeals of Virginia",
     "Justices of the Supreme Court of Virginia",
